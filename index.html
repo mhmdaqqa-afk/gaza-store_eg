@@ -36,6 +36,29 @@ window.addEventListener("message",function(e){if(!e.data||typeof e.data.type!=="
 loadRrweb();
 })();</script>
   <script data-arena-views="true">(function(){var isTop=false;try{isTop=window.self===window.top;}catch(e){}if(!isTop)return;window.__ARENA_META={generationId:"step-5",tournamentId:"95d006f8-fa08-4933-b764-ae25b4f5c555"};var payload={tournamentId:"95d006f8-fa08-4933-b764-ae25b4f5c555",modelId:"step-5"};try{var r=document.referrer;if(r){var u=new URL(r);payload.referrerDomain=u.hostname;}}catch(e){}try{var vid=null;try{vid=localStorage.getItem('arena_vid');}catch(e){}if(!vid){vid=typeof crypto!=="undefined"&&crypto.randomUUID?crypto.randomUUID():(Date.now().toString(36)+Math.random().toString(36).slice(2)).slice(0,32);try{localStorage.setItem('arena_vid',vid);}catch(e){}}if(vid)payload.viewerId=vid;}catch(e){}try{fetch("https://www.designarena.ai/api/agon/page-views",{"method":"POST","headers":{"Content-Type":"application/json"},"body":JSON.stringify(payload),"keepalive":true});}catch(e){}})();</script>
+  <script>
+(function () {
+  var orig = window.fetch.bind(window);
+  var map = {
+    '/api/products': './data-products.json',
+    '/api/storefront': './data-storefront.json',
+    '/api/categories': './data-categories.json',
+    '/api/reviews': './data-reviews.json'
+  };
+  window.fetch = function (input, init) {
+    var url = typeof input === 'string' ? input : (input && input.url) || '';
+    var method = ((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+    var path = url.split('?')[0];
+    if (path.indexOf('/api/') === 0 || path.indexOf('./api/') === 0) {
+      if (method !== 'GET') return Promise.resolve(new Response(JSON.stringify({ error: 'النسخة الثابتة للعرض فقط ولا تدعم الحفظ' }), { status: 405, headers: { 'Content-Type': 'application/json' } }));
+      var key = path;
+      var file = map[key] || './data-empty.json';
+      return orig(file).then(function (r) { return r.ok ? r : new Response('[]', { status: 200, headers: { 'Content-Type': 'application/json' } }); });
+    }
+    return orig(input, init);
+  };
+})();
+</script>
   <script type="module" crossorigin src="./index-Bp6LbtV3.js"></script>
   <link rel="stylesheet" crossorigin href="./index-xcndw1uQ.css">
 </head>
