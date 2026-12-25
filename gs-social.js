@@ -164,7 +164,7 @@
 
   function syncHome() {
     if (document.querySelector('[data-gs-social="home"]')) return;
-    var sections = Array.prototype.slice.call(document.querySelectorAll('main > section'));
+    var sections = Array.prototype.slice.call(document.querySelectorAll('main section'));
     var anchor = sections.find(function (s) { return s.textContent.indexOf('كوني قريبة منا') !== -1; });
     if (!anchor) return;
     insertAfter(anchor, sectionHTML());
