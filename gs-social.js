@@ -117,11 +117,15 @@
   }
 
   function contactHTML() {
-    return '<div class="gs-social gs-social--contact" data-gs-social="contact">' +
+    return '<section class="gs-social gs-social--contact" data-gs-social="contact" aria-labelledby="gs-social-contact-title">' +
       '<div class="gs-social__panel">' +
-      '<div class="gs-social__head"><h3 class="gs-social__title">روابطنا الرسمية</h3></div>' +
+      '<div class="gs-social__head"><div>' +
+      '<span class="gs-social__eyebrow">GAZA STORE</span>' +
+      '<h2 class="gs-social__title" id="gs-social-contact-title">روابطنا الرسمية</h2>' +
+      '<p class="gs-social__desc">تابعي جديد العروض والاختيارات عبر منصاتنا، وانضمي إلى مجموعات مجتمع غزة ستور.</p>' +
+      '</div><span class="gs-social__note">مجموعات واتساب مخصصة للمجتمع وليست خدمة عملاء</span></div>' +
       listHTML(false) +
-      '</div></div>';
+      '</div></section>';
   }
 
   var io = typeof IntersectionObserver === 'function'
@@ -176,12 +180,12 @@
       .find(function (x) { return x.textContent.trim() === 'روابطنا الرسمية'; });
     if (!h2 || !h2.parentElement) return;
     var card = h2.parentElement;
-    var oldList = card.querySelector(':scope > div.mt-4.flex');
-    if (oldList) oldList.style.display = 'none';
+    var grid = card.parentElement;
+    card.style.display = 'none';
     var wrap = document.createElement('div');
     wrap.innerHTML = contactHTML();
     var el = wrap.firstElementChild;
-    card.insertBefore(el, oldList || null);
+    (grid && grid.parentNode ? grid : card).parentNode.insertBefore(el, (grid || card).nextSibling);
     reveal(el);
   }
 

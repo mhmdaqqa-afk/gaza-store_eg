@@ -275,12 +275,12 @@
   line-height: 1;
 }
 
-/* Contact page replacement */
-.gs-social--contact .gs-social__head { margin-bottom: 1rem; }
-.gs-social--contact .gs-social__title { font-size: 1.1rem; color: var(--gs-gold-soft); }
-.gs-social--contact .gs-social__panel { padding: 1.1rem; border-radius: 20px; }
-.gs-social--contact .gs-social__item { min-height: 6.2rem; min-width: 4.8rem; padding: .65rem .4rem; }
-.gs-social--contact .gs-social__icon { width: 2.5rem; height: 2.5rem; }
+/* Contact page replacement (full-width, matches home section) */
+.gs-social--contact { margin-top: 1.5rem; }
+.gs-social--contact .gs-social__head { margin-bottom: 1.25rem; }
+.gs-social--contact .gs-social__title { font-size: clamp(1.35rem, 2.6vw, 1.75rem); }
+.gs-social--contact .gs-social__panel { padding: 1.5rem; }
+@media (min-width: 640px) { .gs-social--contact .gs-social__panel { padding: 2rem; } }
 
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
