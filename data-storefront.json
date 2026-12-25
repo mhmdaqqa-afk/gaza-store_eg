@@ -1,0 +1,279 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "الملابس",
+      "slug": "clothing",
+      "sort_order": 1,
+      "is_active": true,
+      "type": "category",
+      "show_in_menu": true,
+      "image_url": "./img/products/pexels-35150034.webp",
+      "description": "",
+      "icon": ""
+    },
+    {
+      "id": 2,
+      "name": "عطور",
+      "slug": "perfume",
+      "sort_order": 2,
+      "is_active": true,
+      "type": "category",
+      "show_in_menu": true,
+      "image_url": "./img/products/pexels-6958875.webp",
+      "description": "",
+      "icon": ""
+    },
+    {
+      "id": 3,
+      "name": "مأكولات",
+      "slug": "food",
+      "sort_order": 3,
+      "is_active": true,
+      "type": "category",
+      "show_in_menu": true,
+      "image_url": "./img/products/knafeh.webp",
+      "description": "",
+      "icon": ""
+    },
+    {
+      "id": 4,
+      "name": "تراث فلسطيني",
+      "slug": "heritage",
+      "sort_order": 4,
+      "is_active": true,
+      "type": "category",
+      "show_in_menu": true,
+      "image_url": "./img/products/heritage-dress.webp",
+      "description": "",
+      "icon": ""
+    },
+    {
+      "id": 5,
+      "name": "إكسسوارات وهدايا",
+      "slug": "accessories",
+      "sort_order": 5,
+      "is_active": true,
+      "type": "category",
+      "show_in_menu": true,
+      "image_url": "./img/products/hero-editorial.webp",
+      "description": "",
+      "icon": ""
+    },
+    {
+      "id": 6,
+      "name": "خدمات الصالون",
+      "slug": "salon",
+      "sort_order": 6,
+      "is_active": true,
+      "type": "category",
+      "show_in_menu": true,
+      "image_url": "./img/products/hero-editorial.webp",
+      "description": "",
+      "icon": ""
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "eyebrow": "دار الأزياء والجمال · الجيزة",
+      "title": "غزة ستور",
+      "subtitle": "حيث يلتقي الأناقة بالحضور. تشكيلة استثنائية من الملابس والجمال، صُممت لتشعرين أنكِ أنتِ دائماً.",
+      "image_url": "./img/products/hero-editorial.webp",
+      "link_url": "#/products",
+      "cta_label": "تسوقي المجموعة",
+      "position": "hero",
+      "is_active": true,
+      "sort_order": 1,
+      "is_demo": false
+    },
+    {
+      "id": 2,
+      "eyebrow": "BEAUTY ATELIER",
+      "title": "جمالكِ حكاية تُروى",
+      "subtitle": "خدمات كوافير ومكياج وعناية بالبشرة، بحرفية تحترم تفاصيلكِ وتمنحكِ لحظتك الخاصة.",
+      "image_url": "./img/products/salon-editorial.webp",
+      "link_url": "#/salon",
+      "cta_label": "اكتشفي الصالون",
+      "position": "hero",
+      "is_active": true,
+      "sort_order": 2,
+      "is_demo": false
+    },
+    {
+      "id": 3,
+      "eyebrow": "NEW SEASON",
+      "title": "إطلالة تليق بكِ",
+      "subtitle": "قصّات راقية وتفاصيل ذهبية لكل مناسبة. اختاري ما يعبّر عن ذوقكِ.",
+      "image_url": "./img/products/pexels-33108122.webp",
+      "link_url": "#/products?category=clothing",
+      "cta_label": "الملابس",
+      "position": "hero",
+      "is_active": true,
+      "sort_order": 3,
+      "is_demo": false
+    }
+  ],
+  "pages": [
+    {
+      "id": 1,
+      "slug": "about",
+      "title": "من الجيزة، لكل امرأة تبحث عن لمسة مختلفة",
+      "content": "OUR STORY\n\nبدأت غزة ستور من فكرة بسيطة: أن الأناقة ليست مجرد قطعة ترتديها، بل شعور يرافقكِ. نختار كل قطعة وكل خدمة بعناية، ونهتم بالتفاصيل الصغيرة التي تصنع الفرق الكبير.",
+      "eyebrow": "OUR STORY",
+      "image_url": "./img/products/hero-editorial.webp",
+      "cta_label": "تعرّفي على المنتجات",
+      "cta_href": "#/products",
+      "is_published": true,
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "slug": "salon-atelier",
+      "title": "مساحة جمالكِ الخاصة",
+      "content": "THE ATELIER\n\nفي صالون غزة ستور، نؤمن أن كل امرأة تستحق لحظة من الاهتمام. فريق متخصص، منتجات مختارة، وأجواء هادئة تجعل تجربتكِ مميزة من البداية للنهاية.",
+      "eyebrow": "THE ATELIER",
+      "image_url": "./img/products/salon-editorial.webp",
+      "cta_label": "احجزي موعدكِ",
+      "cta_href": "#/salon",
+      "is_published": true,
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "slug": "signature",
+      "title": "تفاصيل صغيرة، أثر كبير",
+      "content": "SIGNATURE DETAILS\n\nمن العطر الذي يرافقكِ إلى اللمسة الأخيرة في إطلالتكِ، نحرص أن تكون كل قطعة في غزة ستور جزءاً من حكايتكِ.",
+      "eyebrow": "SIGNATURE DETAILS",
+      "image_url": "./img/products/pexels-6958875.webp",
+      "cta_label": "",
+      "cta_href": "#/",
+      "is_published": true,
+      "sort_order": 3
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": 1,
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/gaza_store_1",
+      "is_active": true,
+      "sort_order": 0
+    },
+    {
+      "id": 2,
+      "platform": "facebook",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1EVSiPZH2k/",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": 3,
+      "platform": "tiktok",
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": 4,
+      "platform": "whatsapp",
+      "label": "WhatsApp",
+      "url": "https://chat.whatsapp.com/J0meSDb8AzfDmj2Yn3R6Ym",
+      "is_active": true,
+      "sort_order": 3
+    }
+  ],
+  "settings": {
+    "store_name": "غزة ستور",
+    "store_name_en": "EMGGAZA",
+    "tagline": "حيث يلتقي الأناقة بالحضور",
+    "description": "دار أزياء وجمال تجمع بين التفاصيل الاستثنائية واللمسة الفلسطينية.",
+    "contact_phone": "",
+    "contact_email": "",
+    "whatsapp": "",
+    "whatsapp_group": "https://chat.whatsapp.com/J0meSDb8AzfDmj2Yn3R6Ym",
+    "address": "الجيزة - المنشية - شارع 18",
+    "map_url": "https://maps.app.goo.gl/kTgiSr8Q4pcP71rj7",
+    "hours": "السبت – الخميس · 10 صباحاً – 9 مساءً",
+    "currency": "جنيه",
+    "footer_note": "صُنع بحب في الجيزة · كل تفصيلة تحكي حكاية"
+  },
+  "paymentMethods": [],
+  "deliveryMethods": [],
+  "salonServices": [
+    {
+      "id": 10,
+      "slug": "hair-cut-styling",
+      "name": "قص وتصفيف شعر",
+      "description": "قصة مصممة خصيصاً لملامحكِ ونمط حياتكِ، مع تصفيف احترافي يبقي إطلالتكِ متألقة.",
+      "price": 120,
+      "image_url": "./img/products/pexels-3736288.webp",
+      "sort_order": 10,
+      "visible": true,
+      "duration_minutes": 60,
+      "is_active": true,
+      "is_demo": false,
+      "offer_text": ""
+    },
+    {
+      "id": 11,
+      "slug": "evening-makeup",
+      "name": "مكياج سهرة",
+      "description": "إطلالة مكياج متكاملة بأسلوب راقٍ يناسب السهرات والمناسبات.",
+      "price": 250,
+      "image_url": "./img/products/pexels-38765460.webp",
+      "sort_order": 11,
+      "visible": true,
+      "duration_minutes": 60,
+      "is_active": true,
+      "is_demo": false,
+      "offer_text": "الأكثر طلباً"
+    },
+    {
+      "id": 12,
+      "slug": "bridal-makeup",
+      "name": "مكياج عروس",
+      "description": "تجربة مكياج عروس مصممة بعناية، من الجلسة التجريبية إلى يوم الزفاف.",
+      "price": 450,
+      "image_url": "./img/products/pexels-36719930.webp",
+      "sort_order": 12,
+      "visible": true,
+      "duration_minutes": 60,
+      "is_active": true,
+      "is_demo": false,
+      "offer_text": ""
+    },
+    {
+      "id": 13,
+      "slug": "skin-care",
+      "name": "عناية بالبشرة",
+      "description": "جلسة تنظيف وترطيب عميق تعيد لبشرتكِ حيويتها وإشراقها.",
+      "price": 180,
+      "image_url": "./img/products/pexels-33607393.webp",
+      "sort_order": 13,
+      "visible": true,
+      "duration_minutes": 60,
+      "is_active": true,
+      "is_demo": false,
+      "offer_text": ""
+    },
+    {
+      "id": 14,
+      "slug": "hair-color",
+      "name": "صبغة شعر احترافية",
+      "description": "ألوان مختارة بعناية وصباغة متساوية تحافظ على صحة شعركِ ولمعانه.",
+      "price": 220,
+      "image_url": "./img/products/pexels-33607401.webp",
+      "sort_order": 14,
+      "visible": true,
+      "duration_minutes": 60,
+      "is_active": true,
+      "is_demo": false,
+      "offer_text": ""
+    }
+  ],
+  "faqs": []
+}

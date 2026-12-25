@@ -1,0 +1,1068 @@
+[
+  {
+    "id": 1,
+    "slug": "abaya-andalus",
+    "name": "عباءة الأندلس المطرزة",
+    "description": "عباءة أنيقة بتطريز يدوي خفيف على الأكمام، قصة واسعة وتدفق يمنحكِ حضوراً هادئاً.",
+    "price": 410,
+    "image_url": "./img/products/pexels-35150034.webp",
+    "sort_order": 1,
+    "visible": true,
+    "sku": "GS-0001",
+    "short_description": "عباءة أنيقة بتطريز يدوي خفيف على الأكمام، قصة واسعة وتدفق يمنحكِ حضوراً هادئاً.",
+    "details": "خامة ناعية مريحة · بطانة داخلية · مناسب للمناسبات والسهرات",
+    "discount_percent": 15,
+    "category_id": 1,
+    "categories": {
+      "name": "الملابس",
+      "slug": "clothing"
+    },
+    "colors": [
+      "أسود",
+      "كحلي",
+      "زيتوني"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "is_published": true,
+    "is_featured": true,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-35150034.webp",
+        "alt": "عباءة الأندلس المطرزة",
+        "sort_order": 0,
+        "is_primary": true
+      },
+      {
+        "url": "./img/products/pexels-13838842.webp",
+        "alt": "",
+        "sort_order": 0,
+        "is_primary": false
+      },
+      {
+        "url": "./img/products/pexels-13862203.webp",
+        "alt": "",
+        "sort_order": 1,
+        "is_primary": false
+      }
+    ],
+    "variants": [
+      {
+        "id": 101,
+        "color": "أسود",
+        "size": "XS",
+        "stock": 10,
+        "sku": "GS-1-101",
+        "price_adjustment": 0
+      },
+      {
+        "id": 102,
+        "color": "كحلي",
+        "size": "XS",
+        "stock": 10,
+        "sku": "GS-1-102",
+        "price_adjustment": 0
+      },
+      {
+        "id": 103,
+        "color": "زيتوني",
+        "size": "XS",
+        "stock": 10,
+        "sku": "GS-1-103",
+        "price_adjustment": 0
+      },
+      {
+        "id": 104,
+        "color": "أسود",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-1-104",
+        "price_adjustment": 0
+      },
+      {
+        "id": 105,
+        "color": "كحلي",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-1-105",
+        "price_adjustment": 0
+      },
+      {
+        "id": 106,
+        "color": "زيتوني",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-1-106",
+        "price_adjustment": 0
+      },
+      {
+        "id": 107,
+        "color": "أسود",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-1-107",
+        "price_adjustment": 0
+      },
+      {
+        "id": 108,
+        "color": "كحلي",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-1-108",
+        "price_adjustment": 0
+      },
+      {
+        "id": 109,
+        "color": "زيتوني",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-1-109",
+        "price_adjustment": 0
+      },
+      {
+        "id": 110,
+        "color": "أسود",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-1-110",
+        "price_adjustment": 0
+      },
+      {
+        "id": 111,
+        "color": "كحلي",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-1-111",
+        "price_adjustment": 0
+      },
+      {
+        "id": 112,
+        "color": "زيتوني",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-1-112",
+        "price_adjustment": 0
+      },
+      {
+        "id": 113,
+        "color": "أسود",
+        "size": "XL",
+        "stock": 10,
+        "sku": "GS-1-113",
+        "price_adjustment": 0
+      },
+      {
+        "id": 114,
+        "color": "كحلي",
+        "size": "XL",
+        "stock": 10,
+        "sku": "GS-1-114",
+        "price_adjustment": 0
+      },
+      {
+        "id": 115,
+        "color": "زيتوني",
+        "size": "XL",
+        "stock": 10,
+        "sku": "GS-1-115",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "silk-evening-abaya",
+    "name": "عباءة الحرير المسائية",
+    "description": "حرير بلمعة ناعمة وتفاصيل ذهبية رقيقة، لسهرات تترك أثراً.",
+    "price": 520,
+    "image_url": "./img/products/pexels-13838842.webp",
+    "sort_order": 2,
+    "visible": true,
+    "sku": "GS-0002",
+    "short_description": "حرير بلمعة ناعمة وتفاصيل ذهبية رقيقة، لسهرات تترك أثراً.",
+    "details": "خامة حريرية · قصة انسيابية · تنظيف جاف",
+    "discount_percent": 0,
+    "category_id": 1,
+    "categories": {
+      "name": "الملابس",
+      "slug": "clothing"
+    },
+    "colors": [
+      "أسود",
+      "ذهبي"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "is_published": true,
+    "is_featured": true,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-13838842.webp",
+        "alt": "عباءة الحرير المسائية",
+        "sort_order": 0,
+        "is_primary": true
+      },
+      {
+        "url": "./img/products/pexels-35150034.webp",
+        "alt": "",
+        "sort_order": 0,
+        "is_primary": false
+      }
+    ],
+    "variants": [
+      {
+        "id": 201,
+        "color": "أسود",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-2-201",
+        "price_adjustment": 0
+      },
+      {
+        "id": 202,
+        "color": "ذهبي",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-2-202",
+        "price_adjustment": 0
+      },
+      {
+        "id": 203,
+        "color": "أسود",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-2-203",
+        "price_adjustment": 0
+      },
+      {
+        "id": 204,
+        "color": "ذهبي",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-2-204",
+        "price_adjustment": 0
+      },
+      {
+        "id": 205,
+        "color": "أسود",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-2-205",
+        "price_adjustment": 0
+      },
+      {
+        "id": 206,
+        "color": "ذهبي",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-2-206",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "gaza-daily-look",
+    "name": "إطلالة غزة اليومية",
+    "description": "قصة عملية أنيقة للاستخدام اليومي، بخامة خفيفة تناسب كل الفصول.",
+    "price": 320,
+    "image_url": "./img/products/pexels-13791315.webp",
+    "sort_order": 3,
+    "visible": true,
+    "sku": "GS-0003",
+    "short_description": "قصة عملية أنيقة للاستخدام اليومي، بخامة خفيفة تناسب كل الفصول.",
+    "details": "تصميم مريح · سهل الارتداء · متوفر بعدة ألوان",
+    "discount_percent": 0,
+    "category_id": 1,
+    "categories": {
+      "name": "الملابس",
+      "slug": "clothing"
+    },
+    "colors": [
+      "أسود",
+      "بيج"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "is_published": true,
+    "is_featured": false,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-13791315.webp",
+        "alt": "إطلالة غزة اليومية",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 301,
+        "color": "أسود",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-3-301",
+        "price_adjustment": 0
+      },
+      {
+        "id": 302,
+        "color": "بيج",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-3-302",
+        "price_adjustment": 0
+      },
+      {
+        "id": 303,
+        "color": "أسود",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-3-303",
+        "price_adjustment": 0
+      },
+      {
+        "id": 304,
+        "color": "بيج",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-3-304",
+        "price_adjustment": 0
+      },
+      {
+        "id": 305,
+        "color": "أسود",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-3-305",
+        "price_adjustment": 0
+      },
+      {
+        "id": 306,
+        "color": "بيج",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-3-306",
+        "price_adjustment": 0
+      },
+      {
+        "id": 307,
+        "color": "أسود",
+        "size": "XL",
+        "stock": 10,
+        "sku": "GS-3-307",
+        "price_adjustment": 0
+      },
+      {
+        "id": 308,
+        "color": "بيج",
+        "size": "XL",
+        "stock": 10,
+        "sku": "GS-3-308",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "striped-abaya",
+    "name": "العباءة المقلمة الأنيقة",
+    "description": "خطوط رقيقة تمنح القطعة بعداً مختلفاً، مع حزام خفيف يحدد الشكل.",
+    "price": 360,
+    "image_url": "./img/products/pexels-33539328.webp",
+    "sort_order": 4,
+    "visible": true,
+    "sku": "GS-0004",
+    "short_description": "خطوط رقيقة تمنح القطعة بعداً مختلفاً، مع حزام خفيف يحدد الشكل.",
+    "details": "قماش خفيف · حزام مدمج",
+    "discount_percent": 0,
+    "category_id": 1,
+    "categories": {
+      "name": "الملابس",
+      "slug": "clothing"
+    },
+    "colors": [
+      "رمادي",
+      "أسود"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "is_published": true,
+    "is_featured": false,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-33539328.webp",
+        "alt": "العباءة المقلمة الأنيقة",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 401,
+        "color": "رمادي",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-4-401",
+        "price_adjustment": 0
+      },
+      {
+        "id": 402,
+        "color": "أسود",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-4-402",
+        "price_adjustment": 0
+      },
+      {
+        "id": 403,
+        "color": "رمادي",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-4-403",
+        "price_adjustment": 0
+      },
+      {
+        "id": 404,
+        "color": "أسود",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-4-404",
+        "price_adjustment": 0
+      },
+      {
+        "id": 405,
+        "color": "رمادي",
+        "size": "XL",
+        "stock": 10,
+        "sku": "GS-4-405",
+        "price_adjustment": 0
+      },
+      {
+        "id": 406,
+        "color": "أسود",
+        "size": "XL",
+        "stock": 10,
+        "sku": "GS-4-406",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "evening-dress",
+    "name": "فستان السهرة الملكي",
+    "description": "فستان بلمسة درامية وتفاصيل ناعمة، خيار مثالي للمناسبات الخاصة.",
+    "price": 590,
+    "image_url": "./img/products/pexels-33108122.webp",
+    "sort_order": 5,
+    "visible": true,
+    "sku": "GS-0005",
+    "short_description": "فستان بلمسة درامية وتفاصيل ناعمة، خيار مثالي للمناسبات الخاصة.",
+    "details": "قصة محددة عند الخصر · بطانة كاملة",
+    "discount_percent": 9,
+    "category_id": 1,
+    "categories": {
+      "name": "الملابس",
+      "slug": "clothing"
+    },
+    "colors": [
+      "أحمر",
+      "أسود"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "is_published": true,
+    "is_featured": true,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-33108122.webp",
+        "alt": "فستان السهرة الملكي",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 501,
+        "color": "أحمر",
+        "size": "XS",
+        "stock": 10,
+        "sku": "GS-5-501",
+        "price_adjustment": 0
+      },
+      {
+        "id": 502,
+        "color": "أسود",
+        "size": "XS",
+        "stock": 10,
+        "sku": "GS-5-502",
+        "price_adjustment": 0
+      },
+      {
+        "id": 503,
+        "color": "أحمر",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-5-503",
+        "price_adjustment": 0
+      },
+      {
+        "id": 504,
+        "color": "أسود",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-5-504",
+        "price_adjustment": 0
+      },
+      {
+        "id": 505,
+        "color": "أحمر",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-5-505",
+        "price_adjustment": 0
+      },
+      {
+        "id": 506,
+        "color": "أسود",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-5-506",
+        "price_adjustment": 0
+      },
+      {
+        "id": 507,
+        "color": "أحمر",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-5-507",
+        "price_adjustment": 0
+      },
+      {
+        "id": 508,
+        "color": "أسود",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-5-508",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "embroidered-classic",
+    "name": "العباءة الكلاسيكية المطرزة",
+    "description": "تطريز دقيق على الأطراف يمنح هذه القطعة طابعاً تقليدياً مع لمسة عصرية.",
+    "price": 445,
+    "image_url": "./img/products/pexels-8422391.webp",
+    "sort_order": 6,
+    "visible": true,
+    "sku": "GS-0006",
+    "short_description": "تطريز دقيق على الأطراف يمنح هذه القطعة طابعاً تقليدياً مع لمسة عصرية.",
+    "details": "خامة مخملية ناعمة · مناسبة للمناسبات",
+    "discount_percent": 0,
+    "category_id": 1,
+    "categories": {
+      "name": "الملابس",
+      "slug": "clothing"
+    },
+    "colors": [
+      "أسود",
+      "بني داكن"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "is_published": true,
+    "is_featured": false,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-8422391.webp",
+        "alt": "العباءة الكلاسيكية المطرزة",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 601,
+        "color": "أسود",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-6-601",
+        "price_adjustment": 0
+      },
+      {
+        "id": 602,
+        "color": "بني داكن",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-6-602",
+        "price_adjustment": 0
+      },
+      {
+        "id": 603,
+        "color": "أسود",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-6-603",
+        "price_adjustment": 0
+      },
+      {
+        "id": 604,
+        "color": "بني داكن",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-6-604",
+        "price_adjustment": 0
+      },
+      {
+        "id": 605,
+        "color": "أسود",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-6-605",
+        "price_adjustment": 0
+      },
+      {
+        "id": 606,
+        "color": "بني داكن",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-6-606",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "gaza-signature-perfume",
+    "name": "عطر غزة التوقيعي",
+    "description": "نفحات دافئة من العنبر والعود مع لمسة زهرية خفيفة تدوم طويلاً.",
+    "price": 280,
+    "image_url": "./img/products/pexels-6958875.webp",
+    "sort_order": 7,
+    "visible": true,
+    "sku": "GS-0007",
+    "short_description": "نفحات دافئة من العنبر والعود مع لمسة زهرية خفيفة تدوم طويلاً.",
+    "details": "حجم 50 مل · تركيز عالي · عبوة فاخرة",
+    "discount_percent": 0,
+    "category_id": 2,
+    "categories": {
+      "name": "عطور",
+      "slug": "perfume"
+    },
+    "colors": [],
+    "sizes": [
+      "50ml"
+    ],
+    "is_published": true,
+    "is_featured": true,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-6958875.webp",
+        "alt": "عطر غزة التوقيعي",
+        "sort_order": 0,
+        "is_primary": true
+      },
+      {
+        "url": "./img/products/pexels-12456283.webp",
+        "alt": "",
+        "sort_order": 0,
+        "is_primary": false
+      }
+    ],
+    "variants": [
+      {
+        "id": 701,
+        "color": "",
+        "size": "50ml",
+        "stock": 10,
+        "sku": "GS-7-701",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "amber-oud-perfume",
+    "name": "عطر العنبر والعود",
+    "description": "مزيج شرقي غني يجمع بين دفء العود وحلاوة العنبر.",
+    "price": 210,
+    "image_url": "./img/products/pexels-12456275.webp",
+    "sort_order": 8,
+    "visible": true,
+    "sku": "GS-0008",
+    "short_description": "مزيج شرقي غني يجمع بين دفء العود وحلاوة العنبر.",
+    "details": "حجم 30 مل · مثالي للسهرات",
+    "discount_percent": 0,
+    "category_id": 2,
+    "categories": {
+      "name": "عطور",
+      "slug": "perfume"
+    },
+    "colors": [],
+    "sizes": [
+      "30ml"
+    ],
+    "is_published": true,
+    "is_featured": false,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-12456275.webp",
+        "alt": "عطر العنبر والعود",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 801,
+        "color": "",
+        "size": "30ml",
+        "stock": 10,
+        "sku": "GS-8-801",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "golden-musk",
+    "name": "مسك ذهبي",
+    "description": "مسك ناعم بلمسة ذهبية، رائحة قريبة من القلب تدوم معكِ طوال اليوم.",
+    "price": 195,
+    "image_url": "./img/products/pexels-12456284.webp",
+    "sort_order": 9,
+    "visible": true,
+    "sku": "GS-0009",
+    "short_description": "مسك ناعم بلمسة ذهبية، رائحة قريبة من القلب تدوم معكِ طوال اليوم.",
+    "details": "حجم 30 مل · عبوة أنيقة",
+    "discount_percent": 0,
+    "category_id": 2,
+    "categories": {
+      "name": "عطور",
+      "slug": "perfume"
+    },
+    "colors": [],
+    "sizes": [
+      "30ml"
+    ],
+    "is_published": true,
+    "is_featured": false,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/pexels-12456284.webp",
+        "alt": "مسك ذهبي",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 901,
+        "color": "",
+        "size": "30ml",
+        "stock": 10,
+        "sku": "GS-9-901",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "gaza-knafeh",
+    "name": "كنافة غزة بالجبن",
+    "description": "كنافة غزية أصيلة بالجبن الطازج والفستق، تُحضّر يومياً وتصل إليكِ طازجة.",
+    "price": 95,
+    "image_url": "./img/products/knafeh.webp",
+    "sort_order": 15,
+    "visible": true,
+    "sku": "GS-0015",
+    "short_description": "كنافة غزية أصيلة بالجبن الطازج والفستق، تُحضّر يومياً وتصل إليكِ طازجة.",
+    "details": "صندوق ١ كجم · تُحفظ مبردة · تُقدم دافئة",
+    "discount_percent": 14,
+    "category_id": 3,
+    "categories": {
+      "name": "مأكولات",
+      "slug": "food"
+    },
+    "colors": [],
+    "sizes": [
+      "١ كجم",
+      "٢ كجم"
+    ],
+    "is_published": true,
+    "is_featured": true,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/knafeh.webp",
+        "alt": "كنافة غزة بالجبن",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 1501,
+        "color": "",
+        "size": "١ كجم",
+        "stock": 10,
+        "sku": "GS-15-1501",
+        "price_adjustment": 0
+      },
+      {
+        "id": 1502,
+        "color": "",
+        "size": "٢ كجم",
+        "stock": 10,
+        "sku": "GS-15-1502",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "pistachio-baklava",
+    "name": "بقلاوة بالفستق",
+    "description": "طبقات رقيقة من الفيلو بالفستق والقطر، حلوى مناسبة لكل مناسبة.",
+    "price": 120,
+    "image_url": "./img/products/baklava.webp",
+    "sort_order": 16,
+    "visible": true,
+    "sku": "GS-0016",
+    "short_description": "طبقات رقيقة من الفيلو بالفستق والقطر، حلوى مناسبة لكل مناسبة.",
+    "details": "علبة ٥٠٠ جم · مكونات مختارة",
+    "discount_percent": 0,
+    "category_id": 3,
+    "categories": {
+      "name": "مأكولات",
+      "slug": "food"
+    },
+    "colors": [],
+    "sizes": [
+      "٥٠٠ جم"
+    ],
+    "is_published": true,
+    "is_featured": false,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/baklava.webp",
+        "alt": "بقلاوة بالفستق",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 1601,
+        "color": "",
+        "size": "٥٠٠ جم",
+        "stock": 10,
+        "sku": "GS-16-1601",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "tatreez-embroidered-dress",
+    "name": "فستان مطرز بالتطريز الفلسطيني",
+    "description": "قطعة تراثية مطرزة يدوياً بالنقوش الفلسطينية، تحمل تفاصيل تحكي الحكاية.",
+    "price": 620,
+    "image_url": "./img/products/heritage-dress.webp",
+    "sort_order": 17,
+    "visible": true,
+    "sku": "GS-0017",
+    "short_description": "قطعة تراثية مطرزة يدوياً بالنقوش الفلسطينية، تحمل تفاصيل تحكي الحكاية.",
+    "details": "تطريز يدوي · خامة قطنية · قصة واسعة",
+    "discount_percent": 0,
+    "category_id": 4,
+    "categories": {
+      "name": "تراث فلسطيني",
+      "slug": "heritage"
+    },
+    "colors": [
+      "أحمر",
+      "أخضر"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "is_published": true,
+    "is_featured": true,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/heritage-dress.webp",
+        "alt": "فستان مطرز بالتطريز الفلسطيني",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 1701,
+        "color": "أحمر",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-17-1701",
+        "price_adjustment": 0
+      },
+      {
+        "id": 1702,
+        "color": "أخضر",
+        "size": "S",
+        "stock": 10,
+        "sku": "GS-17-1702",
+        "price_adjustment": 0
+      },
+      {
+        "id": 1703,
+        "color": "أحمر",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-17-1703",
+        "price_adjustment": 0
+      },
+      {
+        "id": 1704,
+        "color": "أخضر",
+        "size": "M",
+        "stock": 10,
+        "sku": "GS-17-1704",
+        "price_adjustment": 0
+      },
+      {
+        "id": 1705,
+        "color": "أحمر",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-17-1705",
+        "price_adjustment": 0
+      },
+      {
+        "id": 1706,
+        "color": "أخضر",
+        "size": "L",
+        "stock": 10,
+        "sku": "GS-17-1706",
+        "price_adjustment": 0
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "hand-embroidery-piece",
+    "name": "لوحة تطريز يدوي",
+    "description": "لوحة تطريز فلسطيني بنقوش تقليدية، هدية مميزة تحمل روح المكان.",
+    "price": 260,
+    "image_url": "./img/products/heritage-embroidery.webp",
+    "sort_order": 18,
+    "visible": true,
+    "sku": "GS-0018",
+    "short_description": "لوحة تطريز فلسطيني بنقوش تقليدية، هدية مميزة تحمل روح المكان.",
+    "details": "تطريز يدوي على قماش · بإطار خشبي",
+    "discount_percent": 0,
+    "category_id": 4,
+    "categories": {
+      "name": "تراث فلسطيني",
+      "slug": "heritage"
+    },
+    "colors": [],
+    "sizes": [],
+    "is_published": true,
+    "is_featured": false,
+    "is_demo": false,
+    "sales_count": 0,
+    "rating": 0,
+    "created_at": "2026-12-25T00:00:00.000Z",
+    "images": [
+      {
+        "url": "./img/products/heritage-embroidery.webp",
+        "alt": "لوحة تطريز يدوي",
+        "sort_order": 0,
+        "is_primary": true
+      }
+    ],
+    "variants": [
+      {
+        "id": 1801,
+        "color": "",
+        "size": "",
+        "stock": 10,
+        "sku": "GS-18-1801",
+        "price_adjustment": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "الملابس",
+    "slug": "clothing",
+    "sort_order": 1,
+    "is_active": true,
+    "type": "category",
+    "show_in_menu": true,
+    "image_url": "./img/products/pexels-35150034.webp",
+    "description": "",
+    "icon": ""
+  },
+  {
+    "id": 2,
+    "name": "عطور",
+    "slug": "perfume",
+    "sort_order": 2,
+    "is_active": true,
+    "type": "category",
+    "show_in_menu": true,
+    "image_url": "./img/products/pexels-6958875.webp",
+    "description": "",
+    "icon": ""
+  },
+  {
+    "id": 3,
+    "name": "مأكولات",
+    "slug": "food",
+    "sort_order": 3,
+    "is_active": true,
+    "type": "category",
+    "show_in_menu": true,
+    "image_url": "./img/products/knafeh.webp",
+    "description": "",
+    "icon": ""
+  },
+  {
+    "id": 4,
+    "name": "تراث فلسطيني",
+    "slug": "heritage",
+    "sort_order": 4,
+    "is_active": true,
+    "type": "category",
+    "show_in_menu": true,
+    "image_url": "./img/products/heritage-dress.webp",
+    "description": "",
+    "icon": ""
+  },
+  {
+    "id": 5,
+    "name": "إكسسوارات وهدايا",
+    "slug": "accessories",
+    "sort_order": 5,
+    "is_active": true,
+    "type": "category",
+    "show_in_menu": true,
+    "image_url": "./img/products/hero-editorial.webp",
+    "description": "",
+    "icon": ""
+  },
+  {
+    "id": 6,
+    "name": "خدمات الصالون",
+    "slug": "salon",
+    "sort_order": 6,
+    "is_active": true,
+    "type": "category",
+    "show_in_menu": true,
+    "image_url": "./img/products/hero-editorial.webp",
+    "description": "",
+    "icon": ""
+  }
+]
